@@ -1,0 +1,7 @@
+Welcome to the SwerveDrive2_2022 wiki!
+
+This repository contains the code that is currently being used to control the Raiders Robotics FRC 2022 season robot.
+
+Controller Mapping:
+[RobotControllerMapping2022.pptx](https://github.com/RaidersRobotics5561/SwerveDrive2_2022/files/8193448/RobotControllerMapping2022.pptx)
+
